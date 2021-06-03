@@ -1,1 +1,1 @@
-Welcome to the net-core-docker-demo wiki!
+Welcome to the net-core-docker-demo wiki! Bam!
